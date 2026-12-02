@@ -33,7 +33,7 @@ These **x86_64** packages include Python and Qt. **Install FFmpeg and ffprobe se
 
 Extract the ZIP and open `main.exe`, or extract the tar.gz and run `./ClipCut`. Make the AppImage executable before opening it. The MSI requires administrator privileges. Windows packages are not digitally signed.
 
-[All releases](https://github.com/Luiz-Wendland/clipcut/releases).
+[Release notes and older versions](https://github.com/Luiz-Wendland/clipcut/releases).
 
 English and Brazilian Portuguese are available starting with v0.3.0. Open **Preferences → Language** to switch immediately. ClipCut remembers your choice. **System default** follows the system's preferred supported language and falls back to English.
 
